@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<head>
+  <style>
+    :root {
+      --color-text: #26302e;
+    }
+    * {
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background-color: #ffffff;
+    }
+    .box {
+      border-radius: 5000px;
+      width: 100px;
+      height: 100px;
+    }
+    a {
+      text-decoration: none;
+      color: black;
+    }
+    .btn {
+      background-color: rgb(53, 108, 90);
+      border-radius: 60px;
+      width: 100%;
+      height: 100%;
+    }
+    .flex-center {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .box2 {
+      height: 200px;
+      width: 200px;
+      border-radius: 50px;
+    }
+
+    .flex-space-around {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+    }
+
+    .flex-column {
+      flex-direction: column;
+    }
+    .pt-50 {
+      padding-top: 50px;
+    }
+    .pb-50 {
+      padding-bottom: 50px;
+    }
+
+    footer {
+      background-color: #e3e3e3;
+      width: 100%;
+      height: 200px;
+      background-image: linear-gradient(rgba(0, 157, 255, 0.39)),
+        url(/8652dbba-0aca-4955-8722-cd8f804040b6.jpg);
+      position: relative;
+    }
+    /* footer::after{
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: blue;
+      opacity: 0.5;
+    } */
+    .text-gray {
+      color: var(--color-text);
+    }
+
+    .flex-space-evenly {
+      display: flex;
+      justify-content: space-evenly;
+      align-items: center;
+    }
+    .pd {
+      padding: 50px;
+    }
+    h1 {
+      font-size: xx-large;
+      font-family: monospace;
+    }
+    h5 {
+      font-size: 70px;
+      color: rgb(237, 173, 219);
+    }
+    section {
+      position: relative;
+    }
+    .number {
+      position: absolute;
+      bottom: -20px;
+    }
+  </style>
+</head>
+<body>
+  <header class="flex-center">
+    <h1>Meet</h1>
+    <img src="/Screenshot 2025-09-04 113739.png" />
+  </header>
+  <main>
+    <section class="flex-space-around flex-center pd">
+      <div class="flex-center">
+        <div class="pb-50 flex-center flex-column">
+          <img src="/chill cat.jpg" class="box" />
+          <img src="/chill cat.jpg" class="box" />
+        </div>
+        <div class="pt-50 flex-column flex-center">
+          <img src="/chill cat.jpg" class="box" />
+          <img src="/chill cat.jpg" class="box" />
+        </div>
+        <div class="pb-50 flex-center flex-column">
+          <img src="/chill cat.jpg" class="box" />
+          <img src="/chill cat.jpg" class="box" />
+        </div>
+      </div>
+      <div class="flex-center flex-column">
+        <h1>Group Chat <br> For Everyone</h1>
+        <p>
+          meet makes it easy to chat with everyone <br> face-to-face virtually and
+          collaborate <br>across any device
+        </p>
+        <div class="flex-center">
+          <a class="btn">download</a>
+          <a class="btn">What Is It?</a>
+        </div>
+      </div>
+      <div class="flex-center">
+        <div class="pb-50 flex-center flex-column">
+          <img src="/chill cat.jpg" class="box" />
+          <img src="/chill cat.jpg" class="box" />
+        </div>
+        <div class="flex-center flex-column pt-50">
+          <img src="/chill cat.jpg" class="box" />
+          <img src="/chill cat.jpg" class="box" />
+        </div>
+        <div class="pb-50 flex-center flex-column">
+          <img src="/chill cat.jpg" class="box" />
+          <img src="/chill cat.jpg" class="box" />
+        </div>
+      </div>
+      <p class="number">1</p>
+    </section>
+
+    <section class="pd">
+      <div class="flex-space-evenly">
+        <img src="/ryoba.jpg" class="box2" />
+        <img src="/shy.jpg" class="box2" />
+        <img src="/Fu fu fu Anime girl evil laugh).gif" class="box2" />
+        <img src="/Tom is now a Muslim_3.jpg" class="box2" />
+      </div>
+      <div class="flex-center flex-column pd">
+        <h5>BUILT FOR MODERN USE</h5>
+        <h1>Smarter meetings, all in one place</h1>
+        <p>
+          Send messages, share files, show your screen, and record our meetings-
+          all in one workplace. control who can join with invite-only team
+          access; data encryption, and data export.
+        </p>
+      </div>
+    </section>
+  </main>
+  <footer class="text-gray flex-space-evenly pd">
+    <h1>Experience more together</h1>
+    <p>
+      Stay conneted with reliable HD meetings and unlimited one-on-one and group
+      video sessions.
+    </p>
+    <div class="flex-center">
+      <h2>download</h2>
+    </div>
+  </footer>
+</body>
